@@ -335,7 +335,7 @@
 
 "@nodelib/fs.scandir@2.1.5":
   "integrity" "sha1-dhnC6yGyVIP20WdUi0z9WnSIw9U="
-  "resolved" "https://registry.nlark.com/@nodelib/fs.scandir/download/@nodelib/fs.scandir-2.1.5.tgz"
+  "resolved" "https://registry.npmmirror.com/@nodelib/fs.scandir/download/@nodelib/fs.scandir-2.1.5.tgz"
   "version" "2.1.5"
   dependencies:
     "@nodelib/fs.stat" "2.0.5"
@@ -348,7 +348,7 @@
 
 "@nodelib/fs.walk@^1.2.3":
   "integrity" "sha1-6Vc36LtnRt3t9pxVaVNJTxlv5po="
-  "resolved" "https://registry.nlark.com/@nodelib/fs.walk/download/@nodelib/fs.walk-1.2.8.tgz?cache=0&sync_timestamp=1625769815389&other_urls=https%3A%2F%2Fregistry.nlark.com%2F%40nodelib%2Ffs.walk%2Fdownload%2F%40nodelib%2Ffs.walk-1.2.8.tgz"
+  "resolved" "https://registry.npmmirror.com/@nodelib/fs.walk/download/@nodelib/fs.walk-1.2.8.tgz?cache=0&sync_timestamp=1625769815389&other_urls=https%3A%2F%2Fregistry.npmmirror.com%2F%40nodelib%2Ffs.walk%2Fdownload%2F%40nodelib%2Ffs.walk-1.2.8.tgz"
   "version" "1.2.8"
   dependencies:
     "@nodelib/fs.scandir" "2.1.5"
@@ -364,7 +364,7 @@
 
 "@simonwep/pickr@~1.8.0":
   "integrity" "sha1-ltyGZ1lA18rWPWnCIIPdHLuXl8s="
-  "resolved" "https://registry.nlark.com/@simonwep/pickr/download/@simonwep/pickr-1.8.2.tgz"
+  "resolved" "https://registry.npmmirror.com/@simonwep/pickr/download/@simonwep/pickr-1.8.2.tgz"
   "version" "1.8.2"
   dependencies:
     "core-js" "^3.15.1"
@@ -372,7 +372,7 @@
 
 "@trysound/sax@0.2.0":
   "integrity" "sha1-zMqrdYr1Z2Hre/N69vA/Mm3XmK0="
-  "resolved" "https://registry.nlark.com/@trysound/sax/download/@trysound/sax-0.2.0.tgz"
+  "resolved" "https://registry.npmmirror.com/@trysound/sax/download/@trysound/sax-0.2.0.tgz"
   "version" "0.2.0"
 
 "@types/estree@*":
@@ -605,7 +605,7 @@
 
 "acorn-jsx@^5.2.0", "acorn-jsx@^5.3.1":
   "integrity" "sha1-ftW7VZCLOy8bxVxq8WU7rafweTc="
-  "resolved" "https://registry.nlark.com/acorn-jsx/download/acorn-jsx-5.3.2.tgz"
+  "resolved" "https://registry.npmmirror.com/acorn-jsx/download/acorn-jsx-5.3.2.tgz"
   "version" "5.3.2"
 
 "acorn@^6.0.0 || ^7.0.0 || ^8.0.0", "acorn@^7.1.1", "acorn@^7.4.0":
@@ -647,17 +647,17 @@
 
 "ansi-colors@^4.1.1":
   "integrity" "sha1-y7muJWv3UK8eqzRPIpqif+lLo0g="
-  "resolved" "https://registry.nlark.com/ansi-colors/download/ansi-colors-4.1.1.tgz"
+  "resolved" "https://registry.npmmirror.com/ansi-colors/download/ansi-colors-4.1.1.tgz"
   "version" "4.1.1"
 
 "ansi-regex@^2.0.0":
   "integrity" "sha1-w7M6te42DYbg5ijwRorn7yfWVN8="
-  "resolved" "https://registry.nlark.com/ansi-regex/download/ansi-regex-2.1.1.tgz?cache=0&sync_timestamp=1631634988487&other_urls=https%3A%2F%2Fregistry.nlark.com%2Fansi-regex%2Fdownload%2Fansi-regex-2.1.1.tgz"
+  "resolved" "https://registry.npmmirror.com/ansi-regex/download/ansi-regex-2.1.1.tgz?cache=0&sync_timestamp=1631634988487&other_urls=https%3A%2F%2Fregistry.npmmirror.com%2Fansi-regex%2Fdownload%2Fansi-regex-2.1.1.tgz"
   "version" "2.1.1"
 
 "ansi-regex@^5.0.1":
   "integrity" "sha1-CCyyyJyf6GWaMRpTvWpNxTAdswQ="
-  "resolved" "https://registry.nlark.com/ansi-regex/download/ansi-regex-5.0.1.tgz?cache=0&sync_timestamp=1631634988487&other_urls=https%3A%2F%2Fregistry.nlark.com%2Fansi-regex%2Fdownload%2Fansi-regex-5.0.1.tgz"
+  "resolved" "https://registry.npmmirror.com/ansi-regex/download/ansi-regex-5.0.1.tgz?cache=0&sync_timestamp=1631634988487&other_urls=https%3A%2F%2Fregistry.npmmirror.com%2Fansi-regex%2Fdownload%2Fansi-regex-5.0.1.tgz"
   "version" "5.0.1"
 
 "ansi-styles@^2.2.1":
@@ -723,7 +723,7 @@
 
 "arr-flatten@^1.1.0":
   "integrity" "sha1-NgSLv/TntH4TZkQxbJlmnqWukfE="
-  "resolved" "https://registry.nlark.com/arr-flatten/download/arr-flatten-1.1.0.tgz"
+  "resolved" "https://registry.npmmirror.com/arr-flatten/download/arr-flatten-1.1.0.tgz"
   "version" "1.1.0"
 
 "arr-union@^3.1.0":
@@ -749,7 +749,7 @@
 
 "array-union@^2.1.0":
   "integrity" "sha1-t5hCCtvrHego2ErNii4j0+/oXo0="
-  "resolved" "https://registry.nlark.com/array-union/download/array-union-2.1.0.tgz"
+  "resolved" "https://registry.npmmirror.com/array-union/download/array-union-2.1.0.tgz"
   "version" "2.1.0"
 
 "array-unique@^0.3.2":
@@ -836,7 +836,7 @@
 
 "binary-extensions@^2.0.0":
   "integrity" "sha1-dfUC7q+f/eQvyYgpZFvk6na9ni0="
-  "resolved" "https://registry.nlark.com/binary-extensions/download/binary-extensions-2.2.0.tgz"
+  "resolved" "https://registry.npmmirror.com/binary-extensions/download/binary-extensions-2.2.0.tgz"
   "version" "2.2.0"
 
 "binary@~0.3.0":
@@ -953,7 +953,7 @@
 
 "call-bind@^1.0.0", "call-bind@^1.0.2":
   "integrity" "sha1-sdTonmiBGcPJqQOtMKuy9qkZvjw="
-  "resolved" "https://registry.nlark.com/call-bind/download/call-bind-1.0.2.tgz"
+  "resolved" "https://registry.npmmirror.com/call-bind/download/call-bind-1.0.2.tgz"
   "version" "1.0.2"
   dependencies:
     "function-bind" "^1.1.1"
@@ -961,7 +961,7 @@
 
 "callsites@^3.0.0":
   "integrity" "sha1-s2MKvYlDQy9Us/BRkjjjPNffL3M="
-  "resolved" "https://registry.nlark.com/callsites/download/callsites-3.1.0.tgz"
+  "resolved" "https://registry.npmmirror.com/callsites/download/callsites-3.1.0.tgz"
   "version" "3.1.0"
 
 "camel-case@^4.1.2":
@@ -979,7 +979,7 @@
 
 "capital-case@^1.0.4":
   "integrity" "sha1-nRMCkjU8kkn2sA+lhSvuOKcX5mk="
-  "resolved" "https://registry.nlark.com/capital-case/download/capital-case-1.0.4.tgz"
+  "resolved" "https://registry.npmmirror.com/capital-case/download/capital-case-1.0.4.tgz"
   "version" "1.0.4"
   dependencies:
     "no-case" "^3.0.4"
@@ -1150,14 +1150,14 @@
 
 "convert-source-map@^1.7.0":
   "integrity" "sha1-8zc8MtIbTXgN2ABFFGhPt5HKQ2k="
-  "resolved" "https://registry.nlark.com/convert-source-map/download/convert-source-map-1.8.0.tgz?cache=0&sync_timestamp=1624045304679&other_urls=https%3A%2F%2Fregistry.nlark.com%2Fconvert-source-map%2Fdownload%2Fconvert-source-map-1.8.0.tgz"
+  "resolved" "https://registry.npmmirror.com/convert-source-map/download/convert-source-map-1.8.0.tgz?cache=0&sync_timestamp=1624045304679&other_urls=https%3A%2F%2Fregistry.npmmirror.com%2Fconvert-source-map%2Fdownload%2Fconvert-source-map-1.8.0.tgz"
   "version" "1.8.0"
   dependencies:
     "safe-buffer" "~5.1.1"
 
 "cookie-storage@^6.1.0":
   "integrity" "sha1-KRsvZi2WG+RPmZYmWTQhy/zyN5A="
-  "resolved" "https://registry.nlark.com/cookie-storage/download/cookie-storage-6.1.0.tgz"
+  "resolved" "https://registry.npmmirror.com/cookie-storage/download/cookie-storage-6.1.0.tgz"
   "version" "6.1.0"
 
 "copy-descriptor@^0.1.0":
@@ -1177,7 +1177,7 @@
 
 "core-util-is@~1.0.0":
   "integrity" "sha1-pgQtNjTCsn6TKPg3uWX6yDgI24U="
-  "resolved" "https://registry.nlark.com/core-util-is/download/core-util-is-1.0.3.tgz"
+  "resolved" "https://registry.npmmirror.com/core-util-is/download/core-util-is-1.0.3.tgz"
   "version" "1.0.3"
 
 "cors@^2.8.5":
@@ -1275,7 +1275,7 @@
 
 "deep-is@^0.1.3":
   "integrity" "sha1-pvLc5hL63S7x9Rm3NVHxfoUZmDE="
-  "resolved" "https://registry.nlark.com/deep-is/download/deep-is-0.1.4.tgz"
+  "resolved" "https://registry.npmmirror.com/deep-is/download/deep-is-0.1.4.tgz"
   "version" "0.1.4"
 
 "define-properties@^1.1.3":
@@ -1330,7 +1330,7 @@
 
 "dom-align@^1.12.1":
   "integrity" "sha1-D4Fk69DJwhsMeQMQSTzYVYkqzUs="
-  "resolved" "https://registry.nlark.com/dom-align/download/dom-align-1.12.2.tgz"
+  "resolved" "https://registry.npmmirror.com/dom-align/download/dom-align-1.12.2.tgz"
   "version" "1.12.2"
 
 "dom-scroll-into-view@^2.0.0":
@@ -1340,7 +1340,7 @@
 
 "dom-serializer@^1.0.1":
   "integrity" "sha1-YgZDfTLO767HFhgDIwx6ILwbTZE="
-  "resolved" "https://registry.nlark.com/dom-serializer/download/dom-serializer-1.3.2.tgz?cache=0&sync_timestamp=1621256830355&other_urls=https%3A%2F%2Fregistry.nlark.com%2Fdom-serializer%2Fdownload%2Fdom-serializer-1.3.2.tgz"
+  "resolved" "https://registry.npmmirror.com/dom-serializer/download/dom-serializer-1.3.2.tgz?cache=0&sync_timestamp=1621256830355&other_urls=https%3A%2F%2Fregistry.npmmirror.com%2Fdom-serializer%2Fdownload%2Fdom-serializer-1.3.2.tgz"
   "version" "1.3.2"
   dependencies:
     "domelementtype" "^2.0.1"
@@ -1349,7 +1349,7 @@
 
 "dom-serializer@0":
   "integrity" "sha1-GvuB9TNxcXXUeGVd68XjMtn5u1E="
-  "resolved" "https://registry.nlark.com/dom-serializer/download/dom-serializer-0.2.2.tgz?cache=0&sync_timestamp=1621256830355&other_urls=https%3A%2F%2Fregistry.nlark.com%2Fdom-serializer%2Fdownload%2Fdom-serializer-0.2.2.tgz"
+  "resolved" "https://registry.npmmirror.com/dom-serializer/download/dom-serializer-0.2.2.tgz?cache=0&sync_timestamp=1621256830355&other_urls=https%3A%2F%2Fregistry.npmmirror.com%2Fdom-serializer%2Fdownload%2Fdom-serializer-0.2.2.tgz"
   "version" "0.2.2"
   dependencies:
     "domelementtype" "^2.0.1"
@@ -1452,12 +1452,12 @@
 
 "entities@^1.1.1":
   "integrity" "sha1-vfpzUplmTfr9NFKe1PhSKidf6lY="
-  "resolved" "https://registry.nlark.com/entities/download/entities-1.1.2.tgz?cache=0&sync_timestamp=1628508126700&other_urls=https%3A%2F%2Fregistry.nlark.com%2Fentities%2Fdownload%2Fentities-1.1.2.tgz"
+  "resolved" "https://registry.npmmirror.com/entities/download/entities-1.1.2.tgz?cache=0&sync_timestamp=1628508126700&other_urls=https%3A%2F%2Fregistry.npmmirror.com%2Fentities%2Fdownload%2Fentities-1.1.2.tgz"
   "version" "1.1.2"
 
 "entities@^2.0.0":
   "integrity" "sha1-CY3JDruD2N/6CJ1VJWs1HTTE2lU="
-  "resolved" "https://registry.nlark.com/entities/download/entities-2.2.0.tgz?cache=0&sync_timestamp=1628508126700&other_urls=https%3A%2F%2Fregistry.nlark.com%2Fentities%2Fdownload%2Fentities-2.2.0.tgz"
+  "resolved" "https://registry.npmmirror.com/entities/download/entities-2.2.0.tgz?cache=0&sync_timestamp=1628508126700&other_urls=https%3A%2F%2Fregistry.npmmirror.com%2Fentities%2Fdownload%2Fentities-2.2.0.tgz"
   "version" "2.2.0"
 
 "es-abstract@^1.19.0", "es-abstract@^1.19.1":
@@ -1493,7 +1493,7 @@
 
 "es-to-primitive@^1.2.1":
   "integrity" "sha1-5VzUyc3BiLzvsDs2bHNjI/xciYo="
-  "resolved" "https://registry.nlark.com/es-to-primitive/download/es-to-primitive-1.2.1.tgz"
+  "resolved" "https://registry.npmmirror.com/es-to-primitive/download/es-to-primitive-1.2.1.tgz"
   "version" "1.2.1"
   dependencies:
     "is-callable" "^1.1.4"
@@ -1560,7 +1560,7 @@
 
 "eslint-import-resolver-node@^0.3.6":
   "integrity" "sha1-QEi5WDldqJZoJSAB29nsprg7rL0="
-  "resolved" "https://registry.nlark.com/eslint-import-resolver-node/download/eslint-import-resolver-node-0.3.6.tgz?cache=0&sync_timestamp=1629046546232&other_urls=https%3A%2F%2Fregistry.nlark.com%2Feslint-import-resolver-node%2Fdownload%2Feslint-import-resolver-node-0.3.6.tgz"
+  "resolved" "https://registry.npmmirror.com/eslint-import-resolver-node/download/eslint-import-resolver-node-0.3.6.tgz?cache=0&sync_timestamp=1629046546232&other_urls=https%3A%2F%2Fregistry.npmmirror.com%2Feslint-import-resolver-node%2Fdownload%2Feslint-import-resolver-node-0.3.6.tgz"
   "version" "0.3.6"
   dependencies:
     "debug" "^3.2.7"
@@ -1638,21 +1638,21 @@
 
 "eslint-utils@^2.0.0":
   "integrity" "sha1-0t5eA0JOcH3BDHQGjd7a5wh0Gyc="
-  "resolved" "https://registry.nlark.com/eslint-utils/download/eslint-utils-2.1.0.tgz"
+  "resolved" "https://registry.npmmirror.com/eslint-utils/download/eslint-utils-2.1.0.tgz"
   "version" "2.1.0"
   dependencies:
     "eslint-visitor-keys" "^1.1.0"
 
 "eslint-utils@^2.1.0":
   "integrity" "sha1-0t5eA0JOcH3BDHQGjd7a5wh0Gyc="
-  "resolved" "https://registry.nlark.com/eslint-utils/download/eslint-utils-2.1.0.tgz"
+  "resolved" "https://registry.npmmirror.com/eslint-utils/download/eslint-utils-2.1.0.tgz"
   "version" "2.1.0"
   dependencies:
     "eslint-visitor-keys" "^1.1.0"
 
 "eslint-utils@^3.0.0":
   "integrity" "sha1-iuuvrOc0W7M1WdsKHxOh0tSMNnI="
-  "resolved" "https://registry.nlark.com/eslint-utils/download/eslint-utils-3.0.0.tgz"
+  "resolved" "https://registry.npmmirror.com/eslint-utils/download/eslint-utils-3.0.0.tgz"
   "version" "3.0.0"
   dependencies:
     "eslint-visitor-keys" "^2.0.0"
@@ -1743,7 +1743,7 @@
 
 "esprima@^4.0.0":
   "integrity" "sha1-E7BM2z5sXRnfkatph6hpVhmwqnE="
-  "resolved" "https://registry.nlark.com/esprima/download/esprima-4.0.1.tgz"
+  "resolved" "https://registry.npmmirror.com/esprima/download/esprima-4.0.1.tgz"
   "version" "4.0.1"
 
 "esquery@^1.4.0":
@@ -1873,7 +1873,7 @@
 
 "fastq@^1.6.0":
   "integrity" "sha1-YWdg+Ip1Jr38WWt8q4wYk4w2uYw="
-  "resolved" "https://registry.nlark.com/fastq/download/fastq-1.13.0.tgz"
+  "resolved" "https://registry.npmmirror.com/fastq/download/fastq-1.13.0.tgz"
   "version" "1.13.0"
   dependencies:
     "reusify" "^1.0.4"
@@ -1904,7 +1904,7 @@
 
 "filter-obj@^1.1.0":
   "integrity" "sha1-mzERErxsYSehbgFsbF1/GeCAXFs="
-  "resolved" "https://registry.nlark.com/filter-obj/download/filter-obj-1.1.0.tgz?cache=0&sync_timestamp=1630004006859&other_urls=https%3A%2F%2Fregistry.nlark.com%2Ffilter-obj%2Fdownload%2Ffilter-obj-1.1.0.tgz"
+  "resolved" "https://registry.npmmirror.com/filter-obj/download/filter-obj-1.1.0.tgz?cache=0&sync_timestamp=1630004006859&other_urls=https%3A%2F%2Fregistry.npmmirror.com%2Ffilter-obj%2Fdownload%2Ffilter-obj-1.1.0.tgz"
   "version" "1.1.0"
 
 "find-up@^2.1.0":
@@ -1916,7 +1916,7 @@
 
 "flat-cache@^3.0.4":
   "integrity" "sha1-YbAzgwKy/p+Vfcwy/CqH8cMEixE="
-  "resolved" "https://registry.nlark.com/flat-cache/download/flat-cache-3.0.4.tgz"
+  "resolved" "https://registry.npmmirror.com/flat-cache/download/flat-cache-3.0.4.tgz"
   "version" "3.0.4"
   dependencies:
     "flatted" "^3.1.0"
@@ -1946,7 +1946,7 @@
 
 "fs-extra@^10.0.0":
   "integrity" "sha1-n/YbZV3eU/s0qC34S7IUzoAuF8E="
-  "resolved" "https://registry.nlark.com/fs-extra/download/fs-extra-10.0.0.tgz?cache=0&sync_timestamp=1622604476909&other_urls=https%3A%2F%2Fregistry.nlark.com%2Ffs-extra%2Fdownload%2Ffs-extra-10.0.0.tgz"
+  "resolved" "https://registry.npmmirror.com/fs-extra/download/fs-extra-10.0.0.tgz?cache=0&sync_timestamp=1622604476909&other_urls=https%3A%2F%2Fregistry.npmmirror.com%2Ffs-extra%2Fdownload%2Ffs-extra-10.0.0.tgz"
   "version" "10.0.0"
   dependencies:
     "graceful-fs" "^4.2.0"
@@ -1980,7 +1980,7 @@
 
 "functional-red-black-tree@^1.0.1":
   "integrity" "sha1-GwqzvVU7Kg1jmdKcDj6gslIHgyc="
-  "resolved" "https://registry.nlark.com/functional-red-black-tree/download/functional-red-black-tree-1.0.1.tgz?cache=0&sync_timestamp=1626768951311&other_urls=https%3A%2F%2Fregistry.nlark.com%2Ffunctional-red-black-tree%2Fdownload%2Ffunctional-red-black-tree-1.0.1.tgz"
+  "resolved" "https://registry.npmmirror.com/functional-red-black-tree/download/functional-red-black-tree-1.0.1.tgz?cache=0&sync_timestamp=1626768951311&other_urls=https%3A%2F%2Fregistry.npmmirror.com%2Ffunctional-red-black-tree%2Fdownload%2Ffunctional-red-black-tree-1.0.1.tgz"
   "version" "1.0.1"
 
 "gensync@^1.0.0-beta.2":
@@ -1990,7 +1990,7 @@
 
 "get-intrinsic@^1.0.2", "get-intrinsic@^1.1.0", "get-intrinsic@^1.1.1":
   "integrity" "sha1-FfWfN2+FXERpY5SPDSTNNje0q8Y="
-  "resolved" "https://registry.nlark.com/get-intrinsic/download/get-intrinsic-1.1.1.tgz"
+  "resolved" "https://registry.npmmirror.com/get-intrinsic/download/get-intrinsic-1.1.1.tgz"
   "version" "1.1.1"
   dependencies:
     "function-bind" "^1.1.1"
@@ -1999,7 +1999,7 @@
 
 "get-symbol-description@^1.0.0":
   "integrity" "sha1-f9uByQAQH71WTdXxowr1qtweWNY="
-  "resolved" "https://registry.nlark.com/get-symbol-description/download/get-symbol-description-1.0.0.tgz"
+  "resolved" "https://registry.npmmirror.com/get-symbol-description/download/get-symbol-description-1.0.0.tgz"
   "version" "1.0.0"
   dependencies:
     "call-bind" "^1.0.2"
@@ -2060,7 +2060,7 @@
 
 "has-ansi@^2.0.0":
   "integrity" "sha1-NPUEnOHs3ysGSa8+8k5F7TVBbZE="
-  "resolved" "https://registry.nlark.com/has-ansi/download/has-ansi-2.0.0.tgz?cache=0&sync_timestamp=1631556755105&other_urls=https%3A%2F%2Fregistry.nlark.com%2Fhas-ansi%2Fdownload%2Fhas-ansi-2.0.0.tgz"
+  "resolved" "https://registry.npmmirror.com/has-ansi/download/has-ansi-2.0.0.tgz?cache=0&sync_timestamp=1631556755105&other_urls=https%3A%2F%2Fregistry.npmmirror.com%2Fhas-ansi%2Fdownload%2Fhas-ansi-2.0.0.tgz"
   "version" "2.0.0"
   dependencies:
     "ansi-regex" "^2.0.0"
@@ -2072,17 +2072,17 @@
 
 "has-flag@^1.0.0":
   "integrity" "sha1-nZ55MWXOAXoA8AQYxD+UKnsdEfo="
-  "resolved" "https://registry.nlark.com/has-flag/download/has-flag-1.0.0.tgz"
+  "resolved" "https://registry.npmmirror.com/has-flag/download/has-flag-1.0.0.tgz"
   "version" "1.0.0"
 
 "has-flag@^3.0.0":
   "integrity" "sha1-tdRU3CGZriJWmfNGfloH87lVuv0="
-  "resolved" "https://registry.nlark.com/has-flag/download/has-flag-3.0.0.tgz"
+  "resolved" "https://registry.npmmirror.com/has-flag/download/has-flag-3.0.0.tgz"
   "version" "3.0.0"
 
 "has-flag@^4.0.0":
   "integrity" "sha1-lEdx/ZyByBJlxNaUGGDaBrtZR5s="
-  "resolved" "https://registry.nlark.com/has-flag/download/has-flag-4.0.0.tgz"
+  "resolved" "https://registry.npmmirror.com/has-flag/download/has-flag-4.0.0.tgz"
   "version" "4.0.0"
 
 "has-symbols@^1.0.1", "has-symbols@^1.0.2":
@@ -2092,7 +2092,7 @@
 
 "has-tostringtag@^1.0.0":
   "integrity" "sha1-fhM4GKfTlHNPlB5zw9P5KR5liyU="
-  "resolved" "https://registry.nlark.com/has-tostringtag/download/has-tostringtag-1.0.0.tgz"
+  "resolved" "https://registry.npmmirror.com/has-tostringtag/download/has-tostringtag-1.0.0.tgz"
   "version" "1.0.0"
   dependencies:
     "has-symbols" "^1.0.2"
@@ -2195,7 +2195,7 @@
 
 "import-fresh@^3.0.0", "import-fresh@^3.2.1":
   "integrity" "sha1-NxYsJfy566oublPVtNiM4X2eDCs="
-  "resolved" "https://registry.nlark.com/import-fresh/download/import-fresh-3.3.0.tgz"
+  "resolved" "https://registry.npmmirror.com/import-fresh/download/import-fresh-3.3.0.tgz"
   "version" "3.3.0"
   dependencies:
     "parent-module" "^1.0.0"
@@ -2203,7 +2203,7 @@
 
 "imurmurhash@^0.1.4":
   "integrity" "sha1-khi5srkoojixPcT7a21XbyMUU+o="
-  "resolved" "https://registry.nlark.com/imurmurhash/download/imurmurhash-0.1.4.tgz"
+  "resolved" "https://registry.npmmirror.com/imurmurhash/download/imurmurhash-0.1.4.tgz"
   "version" "0.1.4"
 
 "inflight@^1.0.4":
@@ -2244,7 +2244,7 @@
 
 "is-bigint@^1.0.1":
   "integrity" "sha1-CBR6GHW8KzIAXUHM2Ckd/8ZpHfM="
-  "resolved" "https://registry.nlark.com/is-bigint/download/is-bigint-1.0.4.tgz"
+  "resolved" "https://registry.npmmirror.com/is-bigint/download/is-bigint-1.0.4.tgz"
   "version" "1.0.4"
   dependencies:
     "has-bigints" "^1.0.1"
@@ -2258,7 +2258,7 @@
 
 "is-boolean-object@^1.1.0":
   "integrity" "sha1-XG3CACRt2TIa5LiFoRS7H3X2Nxk="
-  "resolved" "https://registry.nlark.com/is-boolean-object/download/is-boolean-object-1.1.2.tgz"
+  "resolved" "https://registry.npmmirror.com/is-boolean-object/download/is-boolean-object-1.1.2.tgz"
   "version" "1.1.2"
   dependencies:
     "call-bind" "^1.0.2"
@@ -2271,7 +2271,7 @@
 
 "is-callable@^1.1.4", "is-callable@^1.2.4":
   "integrity" "sha1-RzAdWN0CWUB4ZVR4U99tYf5HGUU="
-  "resolved" "https://registry.nlark.com/is-callable/download/is-callable-1.2.4.tgz"
+  "resolved" "https://registry.npmmirror.com/is-callable/download/is-callable-1.2.4.tgz"
   "version" "1.2.4"
 
 "is-core-module@^2.8.0":
@@ -2297,7 +2297,7 @@
 
 "is-date-object@^1.0.1":
   "integrity" "sha1-CEHVU25yTCVZe/bqYuG9OCmN8x8="
-  "resolved" "https://registry.nlark.com/is-date-object/download/is-date-object-1.0.5.tgz"
+  "resolved" "https://registry.npmmirror.com/is-date-object/download/is-date-object-1.0.5.tgz"
   "version" "1.0.5"
   dependencies:
     "has-tostringtag" "^1.0.0"
@@ -2322,12 +2322,12 @@
 
 "is-extendable@^0.1.0", "is-extendable@^0.1.1":
   "integrity" "sha1-YrEQ4omkcUGOPsNqYX1HLjAd/Ik="
-  "resolved" "https://registry.nlark.com/is-extendable/download/is-extendable-0.1.1.tgz"
+  "resolved" "https://registry.npmmirror.com/is-extendable/download/is-extendable-0.1.1.tgz"
   "version" "0.1.1"
 
 "is-extendable@^1.0.1":
   "integrity" "sha1-p0cPnkJnM9gb2B4RVSZOOjUHyrQ="
-  "resolved" "https://registry.nlark.com/is-extendable/download/is-extendable-1.0.1.tgz"
+  "resolved" "https://registry.npmmirror.com/is-extendable/download/is-extendable-1.0.1.tgz"
   "version" "1.0.1"
   dependencies:
     "is-plain-object" "^2.0.4"
@@ -2356,7 +2356,7 @@
 
 "is-number-object@^1.0.4":
   "integrity" "sha1-anqvg4x/BoalC0VT9+VKlklOifA="
-  "resolved" "https://registry.nlark.com/is-number-object/download/is-number-object-1.0.6.tgz"
+  "resolved" "https://registry.npmmirror.com/is-number-object/download/is-number-object-1.0.6.tgz"
   "version" "1.0.6"
   dependencies:
     "has-tostringtag" "^1.0.0"
@@ -2399,14 +2399,14 @@
 
 "is-reference@^1.2.1":
   "integrity" "sha1-iy2sCzcfS8mU/eq6nrVC0DAC0Lc="
-  "resolved" "https://registry.nlark.com/is-reference/download/is-reference-1.2.1.tgz"
+  "resolved" "https://registry.npmmirror.com/is-reference/download/is-reference-1.2.1.tgz"
   "version" "1.2.1"
   dependencies:
     "@types/estree" "*"
 
 "is-regex@^1.1.4":
   "integrity" "sha1-7vVmPNWfpMCuM5UFMj32hUuxWVg="
-  "resolved" "https://registry.nlark.com/is-regex/download/is-regex-1.1.4.tgz"
+  "resolved" "https://registry.npmmirror.com/is-regex/download/is-regex-1.1.4.tgz"
   "version" "1.1.4"
   dependencies:
     "call-bind" "^1.0.2"
@@ -2419,14 +2419,14 @@
 
 "is-string@^1.0.5", "is-string@^1.0.7":
   "integrity" "sha1-DdEr8gBvJVu1j2lREO/3SR7rwP0="
-  "resolved" "https://registry.nlark.com/is-string/download/is-string-1.0.7.tgz"
+  "resolved" "https://registry.npmmirror.com/is-string/download/is-string-1.0.7.tgz"
   "version" "1.0.7"
   dependencies:
     "has-tostringtag" "^1.0.0"
 
 "is-symbol@^1.0.2", "is-symbol@^1.0.3":
   "integrity" "sha1-ptrJO2NbBjymhyI23oiRClevE5w="
-  "resolved" "https://registry.nlark.com/is-symbol/download/is-symbol-1.0.4.tgz?cache=0&sync_timestamp=1620501174327&other_urls=https%3A%2F%2Fregistry.nlark.com%2Fis-symbol%2Fdownload%2Fis-symbol-1.0.4.tgz"
+  "resolved" "https://registry.npmmirror.com/is-symbol/download/is-symbol-1.0.4.tgz?cache=0&sync_timestamp=1620501174327&other_urls=https%3A%2F%2Fregistry.npmmirror.com%2Fis-symbol%2Fdownload%2Fis-symbol-1.0.4.tgz"
   "version" "1.0.4"
   dependencies:
     "has-symbols" "^1.0.2"
@@ -2445,7 +2445,7 @@
 
 "isarray@~1.0.0", "isarray@1.0.0":
   "integrity" "sha1-u5NdSFgsuhaMBoNJV6VKPgcSTxE="
-  "resolved" "https://registry.nlark.com/isarray/download/isarray-1.0.0.tgz"
+  "resolved" "https://registry.npmmirror.com/isarray/download/isarray-1.0.0.tgz"
   "version" "1.0.0"
 
 "isexe@^2.0.0":
@@ -2489,7 +2489,7 @@
 
 "js-tokens@^3.0.0 || ^4.0.0", "js-tokens@^4.0.0":
   "integrity" "sha1-GSA/tZmR35jjoocFDUZHzerzJJk="
-  "resolved" "https://registry.nlark.com/js-tokens/download/js-tokens-4.0.0.tgz?cache=0&sync_timestamp=1619345098261&other_urls=https%3A%2F%2Fregistry.nlark.com%2Fjs-tokens%2Fdownload%2Fjs-tokens-4.0.0.tgz"
+  "resolved" "https://registry.npmmirror.com/js-tokens/download/js-tokens-4.0.0.tgz?cache=0&sync_timestamp=1619345098261&other_urls=https%3A%2F%2Fregistry.npmmirror.com%2Fjs-tokens%2Fdownload%2Fjs-tokens-4.0.0.tgz"
   "version" "4.0.0"
 
 "js-yaml@^3.13.1":
@@ -2536,7 +2536,7 @@
 
 "jsonfile@^6.0.1":
   "integrity" "sha1-vFWyY0eTxnnsZAMJTrE2mKbsCq4="
-  "resolved" "https://registry.nlark.com/jsonfile/download/jsonfile-6.1.0.tgz"
+  "resolved" "https://registry.npmmirror.com/jsonfile/download/jsonfile-6.1.0.tgz"
   "version" "6.1.0"
   dependencies:
     "universalify" "^2.0.0"
@@ -2608,7 +2608,7 @@
 
 "locate-path@^2.0.0":
   "integrity" "sha1-K1aLJl7slExtnA3pw9u7ygNUzY4="
-  "resolved" "https://registry.nlark.com/locate-path/download/locate-path-2.0.0.tgz?cache=0&sync_timestamp=1629895618224&other_urls=https%3A%2F%2Fregistry.nlark.com%2Flocate-path%2Fdownload%2Flocate-path-2.0.0.tgz"
+  "resolved" "https://registry.npmmirror.com/locate-path/download/locate-path-2.0.0.tgz?cache=0&sync_timestamp=1629895618224&other_urls=https%3A%2F%2Fregistry.npmmirror.com%2Flocate-path%2Fdownload%2Flocate-path-2.0.0.tgz"
   "version" "2.0.0"
   dependencies:
     "p-locate" "^2.0.0"
@@ -2626,7 +2626,7 @@
 
 "lodash.truncate@^4.4.2":
   "integrity" "sha1-WjUNoLERO4N+z//VgSy+WNbq4ZM="
-  "resolved" "https://registry.nlark.com/lodash.truncate/download/lodash.truncate-4.4.2.tgz"
+  "resolved" "https://registry.npmmirror.com/lodash.truncate/download/lodash.truncate-4.4.2.tgz"
   "version" "4.4.2"
 
 "lodash@^4.17.15", "lodash@^4.17.21":
@@ -2636,7 +2636,7 @@
 
 "loose-envify@^1.0.0":
   "integrity" "sha1-ce5R+nvkyuwaY4OffmgtgTLTDK8="
-  "resolved" "https://registry.nlark.com/loose-envify/download/loose-envify-1.4.0.tgz?cache=0&sync_timestamp=1631633000868&other_urls=https%3A%2F%2Fregistry.nlark.com%2Floose-envify%2Fdownload%2Floose-envify-1.4.0.tgz"
+  "resolved" "https://registry.npmmirror.com/loose-envify/download/loose-envify-1.4.0.tgz?cache=0&sync_timestamp=1631633000868&other_urls=https%3A%2F%2Fregistry.npmmirror.com%2Floose-envify%2Fdownload%2Floose-envify-1.4.0.tgz"
   "version" "1.4.0"
   dependencies:
     "js-tokens" "^3.0.0 || ^4.0.0"
@@ -2669,7 +2669,7 @@
 
 "map-visit@^1.0.0":
   "integrity" "sha1-7Nyo8TFE5mDxtb1B8S80edmN+48="
-  "resolved" "https://registry.nlark.com/map-visit/download/map-visit-1.0.0.tgz"
+  "resolved" "https://registry.npmmirror.com/map-visit/download/map-visit-1.0.0.tgz"
   "version" "1.0.0"
   dependencies:
     "object-visit" "^1.0.0"
@@ -2831,7 +2831,7 @@
 
 "natural-compare@^1.4.0":
   "integrity" "sha1-Sr6/7tdUHywnrPspvbvRXI1bpPc="
-  "resolved" "https://registry.nlark.com/natural-compare/download/natural-compare-1.4.0.tgz"
+  "resolved" "https://registry.npmmirror.com/natural-compare/download/natural-compare-1.4.0.tgz"
   "version" "1.4.0"
 
 "no-case@^3.0.4":
@@ -2854,7 +2854,7 @@
 
 "nth-check@^2.0.1":
   "integrity" "sha1-Lv4WL1w9oGoolZ+9PbddvuqfD8I="
-  "resolved" "https://registry.nlark.com/nth-check/download/nth-check-2.0.1.tgz?cache=0&sync_timestamp=1631793617973&other_urls=https%3A%2F%2Fregistry.nlark.com%2Fnth-check%2Fdownload%2Fnth-check-2.0.1.tgz"
+  "resolved" "https://registry.npmmirror.com/nth-check/download/nth-check-2.0.1.tgz?cache=0&sync_timestamp=1631793617973&other_urls=https%3A%2F%2Fregistry.npmmirror.com%2Fnth-check%2Fdownload%2Fnth-check-2.0.1.tgz"
   "version" "2.0.1"
   dependencies:
     "boolbase" "^1.0.0"
@@ -2874,7 +2874,7 @@
 
 "object-copy@^0.1.0":
   "integrity" "sha1-fn2Fi3gb18mRpBupde04EnVOmYw="
-  "resolved" "https://registry.nlark.com/object-copy/download/object-copy-0.1.0.tgz"
+  "resolved" "https://registry.npmmirror.com/object-copy/download/object-copy-0.1.0.tgz"
   "version" "0.1.0"
   dependencies:
     "copy-descriptor" "^0.1.0"
@@ -2950,14 +2950,14 @@
 
 "p-limit@^1.1.0":
   "integrity" "sha1-uGvV8MJWkJEcdZD8v8IBDVSzzLg="
-  "resolved" "https://registry.nlark.com/p-limit/download/p-limit-1.3.0.tgz"
+  "resolved" "https://registry.npmmirror.com/p-limit/download/p-limit-1.3.0.tgz"
   "version" "1.3.0"
   dependencies:
     "p-try" "^1.0.0"
 
 "p-locate@^2.0.0":
   "integrity" "sha1-IKAQOyIqcMj9OcwuWAaA893l7EM="
-  "resolved" "https://registry.nlark.com/p-locate/download/p-locate-2.0.0.tgz?cache=0&sync_timestamp=1629892721671&other_urls=https%3A%2F%2Fregistry.nlark.com%2Fp-locate%2Fdownload%2Fp-locate-2.0.0.tgz"
+  "resolved" "https://registry.npmmirror.com/p-locate/download/p-locate-2.0.0.tgz?cache=0&sync_timestamp=1629892721671&other_urls=https%3A%2F%2Fregistry.npmmirror.com%2Fp-locate%2Fdownload%2Fp-locate-2.0.0.tgz"
   "version" "2.0.0"
   dependencies:
     "p-limit" "^1.1.0"
@@ -3005,7 +3005,7 @@
 
 "path-exists@^3.0.0":
   "integrity" "sha1-zg6+ql94yxiSXqfYENe1mwEP1RU="
-  "resolved" "https://registry.nlark.com/path-exists/download/path-exists-3.0.0.tgz"
+  "resolved" "https://registry.npmmirror.com/path-exists/download/path-exists-3.0.0.tgz"
   "version" "3.0.0"
 
 "path-is-absolute@^1.0.0":
@@ -3020,12 +3020,12 @@
 
 "path-parse@^1.0.7":
   "integrity" "sha1-+8EUtgykKzDZ2vWFjkvWi77bZzU="
-  "resolved" "https://registry.nlark.com/path-parse/download/path-parse-1.0.7.tgz"
+  "resolved" "https://registry.npmmirror.com/path-parse/download/path-parse-1.0.7.tgz"
   "version" "1.0.7"
 
 "path-type@^4.0.0":
   "integrity" "sha1-hO0BwKe6OAr+CdkKjBgNzZ0DBDs="
-  "resolved" "https://registry.nlark.com/path-type/download/path-type-4.0.0.tgz"
+  "resolved" "https://registry.npmmirror.com/path-type/download/path-type-4.0.0.tgz"
   "version" "4.0.0"
 
 "picocolors@^1.0.0":
@@ -3069,7 +3069,7 @@
 
 "posthtml-parser@^0.2.0", "posthtml-parser@^0.2.1":
   "integrity" "sha1-NdUw3jhnQMK6JP8usvrznM3ycd0="
-  "resolved" "https://registry.nlark.com/posthtml-parser/download/posthtml-parser-0.2.1.tgz"
+  "resolved" "https://registry.npmmirror.com/posthtml-parser/download/posthtml-parser-0.2.1.tgz"
   "version" "0.2.1"
   dependencies:
     "htmlparser2" "^3.8.3"
@@ -3084,7 +3084,7 @@
 
 "posthtml-render@^1.0.5", "posthtml-render@^1.0.6":
   "integrity" "sha1-QBFAcMRYgcrLkzR9rj7/U6+8/xM="
-  "resolved" "https://registry.nlark.com/posthtml-render/download/posthtml-render-1.4.0.tgz"
+  "resolved" "https://registry.npmmirror.com/posthtml-render/download/posthtml-render-1.4.0.tgz"
   "version" "1.4.0"
 
 "posthtml-svg-mode@^1.0.3":
@@ -3099,7 +3099,7 @@
 
 "posthtml@^0.9.2":
   "integrity" "sha1-9MBtufZ7Yf0XxOJW5+PZUVv3Jv0="
-  "resolved" "https://registry.nlark.com/posthtml/download/posthtml-0.9.2.tgz?cache=0&sync_timestamp=1627459255104&other_urls=https%3A%2F%2Fregistry.nlark.com%2Fposthtml%2Fdownload%2Fposthtml-0.9.2.tgz"
+  "resolved" "https://registry.npmmirror.com/posthtml/download/posthtml-0.9.2.tgz?cache=0&sync_timestamp=1627459255104&other_urls=https%3A%2F%2Fregistry.npmmirror.com%2Fposthtml%2Fdownload%2Fposthtml-0.9.2.tgz"
   "version" "0.9.2"
   dependencies:
     "posthtml-parser" "^0.2.0"
@@ -3218,7 +3218,7 @@
 
 "regexpp@^3.0.0", "regexpp@^3.1.0", "regexpp@^3.2.0":
   "integrity" "sha1-BCWido2PI7rXDKS5BGH6LxIT4bI="
-  "resolved" "https://registry.nlark.com/regexpp/download/regexpp-3.2.0.tgz"
+  "resolved" "https://registry.npmmirror.com/regexpp/download/regexpp-3.2.0.tgz"
   "version" "3.2.0"
 
 "reinterval@^1.1.0":
@@ -3228,7 +3228,7 @@
 
 "repeat-element@^1.1.2":
   "integrity" "sha1-vmgVIIR6tYx1aKx1+/rSjtQtOek="
-  "resolved" "https://registry.nlark.com/repeat-element/download/repeat-element-1.1.4.tgz"
+  "resolved" "https://registry.npmmirror.com/repeat-element/download/repeat-element-1.1.4.tgz"
   "version" "1.1.4"
 
 "repeat-string@^1.6.1":
@@ -3296,7 +3296,7 @@
 
 "rollup-plugin-external-globals@^0.6.1":
   "integrity" "sha1-hhwmC1cnFE4P0bQksQP58Cgvw2U="
-  "resolved" "https://registry.nlark.com/rollup-plugin-external-globals/download/rollup-plugin-external-globals-0.6.1.tgz"
+  "resolved" "https://registry.npmmirror.com/rollup-plugin-external-globals/download/rollup-plugin-external-globals-0.6.1.tgz"
   "version" "0.6.1"
   dependencies:
     "@rollup/pluginutils" "^4.0.0"
@@ -3320,12 +3320,12 @@
 
 "safe-buffer@~5.1.0", "safe-buffer@~5.1.1":
   "integrity" "sha1-mR7GnSluAxN0fVm9/St0XDX4go0="
-  "resolved" "https://registry.nlark.com/safe-buffer/download/safe-buffer-5.1.2.tgz"
+  "resolved" "https://registry.npmmirror.com/safe-buffer/download/safe-buffer-5.1.2.tgz"
   "version" "5.1.2"
 
 "safe-buffer@~5.2.0":
   "integrity" "sha1-Hq+fqb2x/dTsdfWPnNtOa3gn7sY="
-  "resolved" "https://registry.nlark.com/safe-buffer/download/safe-buffer-5.2.1.tgz"
+  "resolved" "https://registry.npmmirror.com/safe-buffer/download/safe-buffer-5.2.1.tgz"
   "version" "5.2.1"
 
 "safe-regex@^1.1.0":
@@ -3379,7 +3379,7 @@
 
 "set-value@^2.0.0", "set-value@^2.0.1":
   "integrity" "sha1-oY1AUw5vB95CKMfe/kInr4ytAFs="
-  "resolved" "https://registry.nlark.com/set-value/download/set-value-2.0.1.tgz"
+  "resolved" "https://registry.npmmirror.com/set-value/download/set-value-2.0.1.tgz"
   "version" "2.0.1"
   dependencies:
     "extend-shallow" "^2.0.1"
@@ -3406,7 +3406,7 @@
 
 "shebang-regex@^3.0.0":
   "integrity" "sha1-rhbxZE2HPsrYQ7AwexQzYtTEIXI="
-  "resolved" "https://registry.nlark.com/shebang-regex/download/shebang-regex-3.0.0.tgz"
+  "resolved" "https://registry.npmmirror.com/shebang-regex/download/shebang-regex-3.0.0.tgz"
   "version" "3.0.0"
 
 "side-channel@^1.0.4":
@@ -3420,12 +3420,12 @@
 
 "slash@^3.0.0":
   "integrity" "sha1-ZTm+hwwWWtvVJAIg2+Nh8bxNRjQ="
-  "resolved" "https://registry.nlark.com/slash/download/slash-3.0.0.tgz"
+  "resolved" "https://registry.npmmirror.com/slash/download/slash-3.0.0.tgz"
   "version" "3.0.0"
 
 "slice-ansi@^4.0.0":
   "integrity" "sha1-UA6N0P1VsFgVCGJVsxla3ypF/ms="
-  "resolved" "https://registry.nlark.com/slice-ansi/download/slice-ansi-4.0.0.tgz"
+  "resolved" "https://registry.npmmirror.com/slice-ansi/download/slice-ansi-4.0.0.tgz"
   "version" "4.0.0"
   dependencies:
     "ansi-styles" "^4.0.0"
@@ -3623,7 +3623,7 @@
 
 "strip-json-comments@^3.1.0", "strip-json-comments@^3.1.1":
   "integrity" "sha1-MfEoGzgyYwQ0gxwxDAHMzajL4AY="
-  "resolved" "https://registry.nlark.com/strip-json-comments/download/strip-json-comments-3.1.1.tgz"
+  "resolved" "https://registry.npmmirror.com/strip-json-comments/download/strip-json-comments-3.1.1.tgz"
   "version" "3.1.1"
 
 "supports-color@^2.0.0":
@@ -3707,12 +3707,12 @@
 
 "text-table@^0.2.0":
   "integrity" "sha1-f17oI66AUgfACvLfSoTsP8+lcLQ="
-  "resolved" "https://registry.nlark.com/text-table/download/text-table-0.2.0.tgz"
+  "resolved" "https://registry.npmmirror.com/text-table/download/text-table-0.2.0.tgz"
   "version" "0.2.0"
 
 "to-fast-properties@^2.0.0":
   "integrity" "sha1-3F5pjL0HkmW8c+A3doGk5Og/YW4="
-  "resolved" "https://registry.nlark.com/to-fast-properties/download/to-fast-properties-2.0.0.tgz?cache=0&sync_timestamp=1628418893613&other_urls=https%3A%2F%2Fregistry.nlark.com%2Fto-fast-properties%2Fdownload%2Fto-fast-properties-2.0.0.tgz"
+  "resolved" "https://registry.npmmirror.com/to-fast-properties/download/to-fast-properties-2.0.0.tgz?cache=0&sync_timestamp=1628418893613&other_urls=https%3A%2F%2Fregistry.npmmirror.com%2Fto-fast-properties%2Fdownload%2Fto-fast-properties-2.0.0.tgz"
   "version" "2.0.0"
 
 "to-object-path@^0.3.0":
@@ -3913,7 +3913,7 @@
 
 "vite-plugin-components@^0.13.3":
   "integrity" "sha1-i9oPUI7pAkmgZrpj1ZhXmOXKn+0="
-  "resolved" "https://registry.nlark.com/vite-plugin-components/download/vite-plugin-components-0.13.3.tgz"
+  "resolved" "https://registry.npmmirror.com/vite-plugin-components/download/vite-plugin-components-0.13.3.tgz"
   "version" "0.13.3"
   dependencies:
     "debug" "^4.3.2"
@@ -3923,7 +3923,7 @@
 
 "vite-plugin-eslint@^1.3.0":
   "integrity" "sha1-y8PxVCyl6Q1ZLM+2tJV+m2P5mg4="
-  "resolved" "https://registry.nlark.com/vite-plugin-eslint/download/vite-plugin-eslint-1.3.0.tgz"
+  "resolved" "https://registry.npmmirror.com/vite-plugin-eslint/download/vite-plugin-eslint-1.3.0.tgz"
   "version" "1.3.0"
   dependencies:
     "@rollup/pluginutils" "^4.1.0"
@@ -3998,7 +3998,7 @@
 
 "vue-cookies@^1.7.4":
   "integrity" "sha1-0kHQoEMdoHlYN2UdELTXPnyNPo0="
-  "resolved" "https://registry.nlark.com/vue-cookies/download/vue-cookies-1.7.4.tgz"
+  "resolved" "https://registry.npmmirror.com/vue-cookies/download/vue-cookies-1.7.4.tgz"
   "version" "1.7.4"
 
 "vue-eslint-parser@^7.10.0":
@@ -4095,7 +4095,7 @@
 
 "wrappy@1":
   "integrity" "sha1-tSQ9jz7BqjXxNkYFvA0QNuMKtp8="
-  "resolved" "https://registry.nlark.com/wrappy/download/wrappy-1.0.2.tgz?cache=0&sync_timestamp=1619133505879&other_urls=https%3A%2F%2Fregistry.nlark.com%2Fwrappy%2Fdownload%2Fwrappy-1.0.2.tgz"
+  "resolved" "https://registry.npmmirror.com/wrappy/download/wrappy-1.0.2.tgz?cache=0&sync_timestamp=1619133505879&other_urls=https%3A%2F%2Fregistry.npmmirror.com%2Fwrappy%2Fdownload%2Fwrappy-1.0.2.tgz"
   "version" "1.0.2"
 
 "ws@^7.5.5":
